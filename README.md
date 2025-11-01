@@ -589,6 +589,5 @@ SOFTWARE.
 
 ---
 
-**Made with ❤️ by the Smart Logistics Team**
 
-*Star ⭐ this repository if you find it helpful!*
+
